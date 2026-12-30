@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="675" rx="18" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="17" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Top Accent Strip -->
+  <rect x="0" y="0" width="1200" height="8" rx="4" fill="#0284c7"/>
+
+  <!-- Header -->
+  <text x="52" y="56" font-size="25" font-weight="700" fill="#0f172a">65-nm CMOS Shared-Ramp Neural Recording AFE</text>
+  <text x="52" y="84" font-size="15" fill="#475569">Pixel-local analog front-end &amp; clock-gated readout paired with global shared-ramp conversion resources</text>
+
+  <!-- Spec Badges -->
+  <g transform="translate(888, 34)">
+    <rect x="0" y="0" width="84" height="32" rx="16" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="42" y="21" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0369a1">65 nm</text>
+    <rect x="92" y="0" width="82" height="32" rx="16" fill="#ccfbf1" stroke="#5eead4"/>
+    <text x="133" y="21" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f766e">20 kS/s</text>
+    <rect x="182" y="0" width="78" height="32" rx="16" fill="#e2e8f0" stroke="#cbd5e1"/>
+    <text x="221" y="21" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1e293b">1.2 V</text>
+  </g>
+
+  <!-- PIXEL-LOCAL DOMAIN CONTAINER -->
+  <rect x="44" y="114" width="1112" height="310" rx="16" fill="#ffffff" stroke="#0284c7" stroke-width="2" stroke-dasharray="8 6" filter="url(#shadow)"/>
+  <rect x="64" y="100" width="290" height="28" rx="6" fill="#0284c7"/>
+  <text x="209" y="119" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#ffffff">PIXEL-LOCAL DOMAIN (PER CHANNEL)</text>
+
+  <!-- Sub-label Analog vs Digital -->
+  <rect x="64" y="140" width="760" height="218" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="80" y="162" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#0369a1">ANALOG SIGNAL CHAIN  ·  3.42 µW  ·  0.0030 mm² (prelim. layout)</text>
+
+  <rect x="844" y="140" width="292" height="218" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="860" y="162" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#0f766e">LOCAL DIGITAL  ·  117 µm²</text>
+
+  <!-- Input Electrode -->
+  <g transform="translate(64, 212)">
+    <text x="26" y="-8" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Electrode</text>
+    <circle cx="26" cy="20" r="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="26" y="25" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">V<tspan dy="3" font-size="8.5">in</tspan></text>
+    <text x="26" y="54" text-anchor="middle" font-size="10" fill="#64748b">AP 300 Hz</text>
+    <text x="26" y="67" text-anchor="middle" font-size="10" fill="#64748b">– 10 kHz</text>
+  </g>
+
+  <!-- Block 1: CCIA -->
+  <g transform="translate(128, 186)" filter="url(#shadow)">
+    <rect width="122" height="108" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect width="122" height="26" rx="10" fill="#0284c7"/>
+    <rect y="14" width="122" height="12" fill="#0284c7"/>
+    <text x="61" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">CCIA</text>
+    <text x="61" y="48" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Folded-Cascode</text>
+    <text x="61" y="64" text-anchor="middle" font-size="11" fill="#475569">OTA + SC-CMFB</text>
+    <text x="61" y="81" text-anchor="middle" font-size="10.5" fill="#0369a1">f<tspan dy="2" font-size="8.5">CMFB</tspan><tspan dy="-2"> = 100 kHz</tspan></text>
+    <text x="61" y="96" text-anchor="middle" font-size="10.5" fill="#64748b">AC-coupled LNA</text>
+  </g>
+
+  <!-- Block 2: Sallen-Key LPF -->
+  <g transform="translate(274, 186)" filter="url(#shadow)">
+    <rect width="122" height="108" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect width="122" height="26" rx="10" fill="#0284c7"/>
+    <rect y="14" width="122" height="12" fill="#0284c7"/>
+    <text x="61" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2nd-Order LPF</text>
+    <text x="61" y="48" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Sallen–Key</text>
+    <text x="61" y="64" text-anchor="middle" font-size="11" fill="#475569">Pseudo-Resistor</text>
+    <text x="61" y="81" text-anchor="middle" font-size="10.5" fill="#0369a1">Anti-aliasing</text>
+    <text x="61" y="96" text-anchor="middle" font-size="10.5" fill="#64748b">Low-area R<tspan dy="2" font-size="8.5">eq</tspan></text>
+  </g>
+
+  <!-- Block 3: Boxcar Integrator -->
+  <g transform="translate(420, 186)" filter="url(#shadow)">
+    <rect width="126" height="108" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect width="126" height="26" rx="10" fill="#0284c7"/>
+    <rect y="14" width="126" height="12" fill="#0284c7"/>
+    <text x="63" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Boxcar Integrator</text>
+    <text x="63" y="48" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Source-Degen.</text>
+    <text x="63" y="64" text-anchor="middle" font-size="11" fill="#475569">Symmetric OTA</text>
+    <text x="63" y="81" text-anchor="middle" font-size="10.5" fill="#0369a1">T<tspan dy="2" font-size="8.5">int</tspan><tspan dy="-2"> = 10 µs Notch</tspan></text>
+    <text x="63" y="96" text-anchor="middle" font-size="10.5" fill="#64748b">Rejects 100 kHz</text>
+  </g>
+
+  <!-- Block 4: Charge-Sharing S/H -->
+  <g transform="translate(570, 186)" filter="url(#shadow)">
+    <rect width="102" height="108" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect width="102" height="26" rx="10" fill="#0369a1"/>
+    <rect y="14" width="102" height="12" fill="#0369a1"/>
+    <text x="51" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">S/H</text>
+    <text x="51" y="50" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Charge-</text>
+    <text x="51" y="66" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Sharing</text>
+    <text x="51" y="86" text-anchor="middle" font-size="10.5" fill="#64748b">Hold for</text>
+    <text x="51" y="99" text-anchor="middle" font-size="10.5" fill="#64748b">conversion</text>
+  </g>
+
+  <!-- Block 5: Auto-Zero Comparator -->
+  <g transform="translate(696, 186)" filter="url(#shadow)">
+    <rect width="114" height="108" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+    <rect width="114" height="26" rx="10" fill="#0f172a"/>
+    <rect y="14" width="114" height="12" fill="#0f172a"/>
+    <text x="57" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">AZ Comparator</text>
+    <text x="57" y="48" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">Output-Sampled</text>
+    <text x="57" y="64" text-anchor="middle" font-size="11" fill="#475569">Open-Loop DDA</text>
+    <text x="57" y="82" text-anchor="middle" font-size="10.5" fill="#0d9488">σ: 6.39 mV →</text>
+    <text x="57" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d9488">16.5 µV</text>
+  </g>
+
+  <!-- Local Digital Blocks -->
+  <g transform="translate(862, 186)" filter="url(#shadow)">
+    <rect width="128" height="108" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+    <rect width="128" height="26" rx="10" fill="#0d9488"/>
+    <rect y="14" width="128" height="12" fill="#0d9488"/>
+    <text x="64" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">9-Bit Code Bank</text>
+    <text x="64" y="49" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">Clock-Gated</text>
+    <text x="64" y="65" text-anchor="middle" font-size="11" fill="#475569">11 DFF + 1 ICG</text>
+    <text x="64" y="83" text-anchor="middle" font-size="10.5" fill="#0f766e">−71.2% toggles</text>
+    <text x="64" y="97" text-anchor="middle" font-size="10.5" fill="#64748b">2.7 → 1.2 µW</text>
+  </g>
+
+  <g transform="translate(1010, 186)" filter="url(#shadow)">
+    <rect width="110" height="108" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+    <rect width="110" height="26" rx="10" fill="#0f766e"/>
+    <rect y="14" width="110" height="12" fill="#0f766e"/>
+    <text x="55" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">Serial Readout</text>
+    <text x="55" y="54" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">Scan / Shift</text>
+    <text x="55" y="72" text-anchor="middle" font-size="10.5" fill="#475569">9-bit digital</text>
+    <text x="55" y="87" text-anchor="middle" font-size="10.5" fill="#475569">output stream</text>
+  </g>
+
+  <!-- Signal Path Arrows -->
+  <line x1="104" y1="238" x2="125" y2="238" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="250" y1="238" x2="271" y2="238" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="396" y1="238" x2="417" y2="238" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="546" y1="238" x2="567" y2="238" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="672" y1="238" x2="693" y2="238" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="810" y1="238" x2="859" y2="238" stroke="#0d9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <line x1="990" y1="238" x2="1007" y2="238" stroke="#0d9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <line x1="1120" y1="238" x2="1148" y2="238" stroke="#0d9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <text x="1141" y="226" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f766e">D<tspan dy="2" font-size="8">OUT</tspan></text>
+
+  <!-- Notch alignment callout inside analog box -->
+  <rect x="278" y="316" width="490" height="30" rx="8" fill="#e0f2fe" stroke="#bae6fd"/>
+  <text x="523" y="336" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0369a1">Timing alignment: 10 µs boxcar integration notch suppresses 100 kHz SC-CMFB ripple</text>
+
+  <!-- GLOBAL SHARED DOMAIN -->
+  <rect x="44" y="454" width="1112" height="96" rx="16" fill="#0f172a" filter="url(#shadow)"/>
+  <text x="72" y="484" font-size="12" font-weight="700" letter-spacing="0.9" fill="#7dd3fc">GLOBAL SHARED RESOURCES (AMORTIZED ACROSS ARRAY)</text>
+
+  <g transform="translate(72, 496)">
+    <rect width="265" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="132" y="25" text-anchor="middle" font-size="13" font-weight="600" fill="#f8fafc">Global Ramp Generator</text>
+  </g>
+  <g transform="translate(362, 496)">
+    <rect width="265" height="40" rx="8" fill="#1e293b" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="132" y="25" text-anchor="middle" font-size="13" font-weight="600" fill="#f8fafc">9-Bit Global Counter</text>
+  </g>
+  <g transform="translate(652, 496)">
+    <rect width="285" height="40" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="142" y="25" text-anchor="middle" font-size="13" font-weight="600" fill="#f8fafc">Timing &amp; Frame Controller</text>
+  </g>
+  <g transform="translate(962, 496)">
+    <rect width="166" height="40" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+    <text x="83" y="25" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">Biasing &amp; Clk</text>
+  </g>
+
+  <!-- Vertical connections from Global to Pixel -->
+  <path d="M 204 496 L 204 440 L 753 440 L 753 298" fill="none" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <rect x="342" y="427" width="144" height="22" rx="4" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="414" y="442" text-anchor="middle" font-size="11" font-weight="600" fill="#0369a1">V<tspan dy="2" font-size="8.5">RAMP</tspan><tspan dy="-2"> (shared analog)</tspan></text>
+
+  <path d="M 494 496 L 494 446 L 926 446 L 926 298" fill="none" stroke="#0d9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <rect x="780" y="388" width="140" height="22" rx="4" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="850" y="403" text-anchor="middle" font-size="11" font-weight="600" fill="#0f766e">9-bit code bus</text>
+
+  <path d="M 794 496 L 794 452 L 1065 452 L 1065 298" fill="none" stroke="#475569" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+
+  <!-- Bottom Metrics Strip -->
+  <g transform="translate(44, 574)">
+    <rect width="1112" height="72" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(30, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">GAIN @ 1 kHz</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0f172a">43.2 dB</text>
+    </g>
+    <line x1="200" y1="16" x2="200" y2="56" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(226, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">DECODED IRN</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0284c7">5.4 µV<tspan font-size="13" font-weight="600">rms</tspan></text>
+    </g>
+    <line x1="416" y1="16" x2="416" y2="56" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(442, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">SNDR (FS-NORM.)</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0f172a">40.4 dB</text>
+    </g>
+    <line x1="636" y1="16" x2="636" y2="56" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(662, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">THD / SFDR</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0d9488">0.36% / 50.1 dB</text>
+    </g>
+    <line x1="910" y1="16" x2="910" y2="56" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(936, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">ANALOG POWER</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0f172a">3.42 µW/ch</text>
+    </g>
+  </g>
+</svg>

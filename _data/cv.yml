@@ -1,189 +1,124 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Fangyu He
+  label: MSc in Analogue and Digital Integrated Circuit Design
+  email: fangyuhe02@gmail.com
+  location: London, UK
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Analog and mixed-signal IC designer focusing on low-power biomedical front-ends, data converters, and microwave/microfluidic sensor interfaces.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: FangyuHe14
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Imperial College London
+        location: London, UK
+        area: Analogue and Digital Integrated Circuit Design
+        studyType: MSc
+        start_date: 2025-09
+        end_date: 2026-09
         highlights:
-          - Description 1.
-          - Description 2.
+          - Department of Electrical and Electronic Engineering; Next Generation Neural Interfaces Lab.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Beijing University of Posts and Telecommunications (BUPT)
+        location: Beijing, China
+        area: Electronic Information Science and Technology
+        studyType: BEng
+        start_date: 2021-09
+        end_date: 2025-07
+        score: "3.73/4.0"
+        courses: "Design of Analog Integrated Circuits (93), ASIC Design Theory and Application (95), Fundamentals of Circuit Analysis (98), Foundation for Microwave Engineering (90), Digital Circuits and Logic Design (92)"
         highlights:
-          - Description 1.
-          - Description 2.
+          - School of Electronic Engineering; awarded Excellent Bachelor's Thesis of Beijing Municipality (2025).
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Imperial College London (Next Generation Neural Interfaces Lab)
+        position: MSc Thesis Researcher
+        location: London, UK
+        start_date: 2025-11
+        end_date: 2026-09
+        summary: "Low-Power Analogue Front-End Architectures for Ultra-Scalable Neural Recording Channels (Advisors: Prof. Timothy G. Constandinou, Dr. Ian Williams)."
         highlights:
-          - Relativity
-          - Description 2.
+          - Designed a 20 kS/s, 1.2 V action-potential (300 Hz–10 kHz) recording channel in 65-nm CMOS integrating a CCIA, pseudo-resistor Sallen–Key LPF, source-degenerated boxcar integrator, charge-sharing S/H, and output-sampled auto-zero comparator.
+          - Partitioned 9-bit shared-ramp conversion (global ramp/counter/controller; local comparator, code register, and serial readout), aligning the 10 µs boxcar notch to the 100 kHz SC-CMFB clock and cutting comparator offset σ from 6.39 mV to 16.5 µV.
+          - Synthesized and routed pixel-local digital control and clock-gated code bank in 65-nm CMOS (Cadence Genus, Innovus) with 11 flip-flops and 1 ICG cell in 117 µm² cell area, achieving 71.2% toggle saving and lowering estimated digital power from 2.7 µW to 1.2 µW.
+          - Verified pre-silicon performance in schematic and Monte Carlo simulation with 43.2 dB gain (1 kHz), 5.4 µV RMS decoded IRN, 40.4 dB FS-normalized SNDR (0.36% THD, 50.1 dB SFDR for 1 kHz, 1 mVpp input), 3.42 µW analog power, and 0.0030 mm² preliminary analog area/ch.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Beijing University of Posts and Telecommunications (BUPT)
+        position: Undergraduate Thesis Researcher
+        location: Beijing, China
+        start_date: 2024-08
+        end_date: 2025-05
+        summary: "Design of a Microfluidic SIW Sensor for Liquid Characterization (Advisor: Assoc. Prof. Zhijiao Chen). Awarded Excellent Bachelor's Thesis of Beijing Municipality (2025)."
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+          - Designed and fabricated a compact TE101-mode substrate-integrated waveguide (SIW) resonant-cavity sensor on Rogers 4350B substrate with a field-concentrating slot-ring aperture to measure liquid permittivity and loss tangent.
+          - Simulated 5.58 MHz/Δεr permittivity sensitivity (+13.75% over the unloaded cavity) and 2.96× higher loss-tangent sensitivity in HFSS; bench-measured nine isopropanol–water mixtures on an AV3656A VNA (5.5 mV and 0.65° per 1% concentration).
+          - Proposed a VNA-free AD8302 gain/phase readout scheme and fitted bivariate quadratic regression models in MATLAB to recover relative permittivity and loss tangent from two DC voltages (0.81% and 3.08% mean relative validation error).
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: 8-Bit 10 kS/s Segmented Current-Steering DAC in 45-nm CMOS
+        start_date: 2026-01
+        end_date: 2026-03
+        summary: Imperial College London coursework project in GPDK45 (1 V supply) covering schematic design, custom DRC/LVS-clean layout, and post-layout verification.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Implemented 4 binary LSBs + 4 thermometer MSBs (256 unit sources, 25.6 µA full scale) with an on-chip SPI receiver, β-multiplier bias, and two-stage Miller-compensated TIA output stage.
+          - Achieved pre-layout DNL within ±0.4 LSB and INL within ±0.7 LSB; verified monotonicity post-layout (INL ≈ ±2 LSB near supply rails from TIA headroom and routing parasitics) in a 0.0085 mm² dummy-ringed common-centroid layout.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Mixed-Signal Complex Impedance Analyzer
+        start_date: 2026-01
+        end_date: 2026-03
+        summary: Two-person Imperial College London coursework prototype (primary role in analog circuit design, SPICE simulation, PCB layout/assembly, and bench testing).
+        highlights:
+          - Designed the 100 Hz–100 kHz analog front-end (AD9833 DDS, AD8065 auto-balancing bridge with six switched feedback ranges, Schmitt-trigger saturation detector, 0°/90° synchronous I/Q demodulator) and assembled the custom PCB.
+          - Covered 10 Ω–1 MΩ in simulation and bench-validated 100 Ω–1 MΩ resistive loads (1.39–2.53% error; 6.96% worst-case at 100 Ω) and nanofarad capacitive loads (within ±3.64% error).
+          - Integrated the analog hardware with STM32 synchronized dual-channel ADC sampling, interrupt-driven auto-ranging, offset/open calibration, and beat-frequency phase compensation.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Monitoring System for Liquid Insulating Performance in Transformers
+        start_date: 2023-10
+        end_date: 2024-06
+        summary: "BUPT College Students' Innovation and Entrepreneurship Training Program — Team Leader (Advisor: Assoc. Prof. Zhijiao Chen)."
+        highlights:
+          - Designed a transformer-oil-filled quadruplet cavity filter sensor tracking oil permittivity shifts via passband movement at a fixed frequency.
+          - Achieved 5% fractional bandwidth, one transmission zero, and −40 dB stopband attenuation via CST coupling-matrix extraction and HFSS simulation.
+
+      - name: Mixed-Signal Chip Testing of MT8880 on Automatic Test Equipment
+        start_date: 2024-04
+        end_date: 2024-06
+        summary: National College Students IC Innovation and Entrepreneurship Competition (CICIEC) — Core Member.
+        highlights:
+          - Tested AC/DC and functional specifications of an MT8880 DTMF transceiver on a Sinodyne ST3020 ATE platform.
+          - Designed and fabricated custom interface and test PCBs in Altium Designer.
+
+    Awards:
+      - title: Excellent Bachelor's Thesis of Beijing Municipality
+        date: 2025-06
+        awarder: Beijing Municipal Education Commission
+        summary: Awarded for the undergraduate thesis on microfluidic SIW resonant-cavity sensors for liquid characterization.
+
+      - title: Third-Class Award, TI Cup National Undergraduate Electronics Design Contest (Beijing Regional)
+        date: 2023-08
+        awarder: TI Cup Organizing Committee (Beijing)
+
+      - title: Third-Class Scholarship for Outstanding Students
+        date: 2023-12
+        awarder: Beijing University of Posts and Telecommunications
+        summary: Awarded consecutively in 2021, 2022, and 2023.
+
+    Skills:
+      - name: Analog / Mixed-Signal IC
+        keywords: "Cadence Virtuoso, LTspice"
+      - name: Digital IC & HDL
+        keywords: "Verilog / SystemVerilog, Cadence Genus, Cadence Innovus, Quartus, ModelSim"
+      - name: RF / Microwave
+        keywords: "HFSS, CST Microwave Studio, Keysight ADS"
+      - name: Programming
+        keywords: "Python, MATLAB, C"
+      - name: PCB Layout
+        keywords: "Altium Designer, KiCad"
+
+    Languages:
+      - name: English
+        summary: "Fluent (IELTS 7.5, GRE 339)"
+      - name: Chinese
+        summary: "Native speaker"

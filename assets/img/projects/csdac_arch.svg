@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <filter id="sh" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="17" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="8" rx="4" fill="#0f172a"/>
+
+  <!-- Header -->
+  <text x="52" y="56" font-size="25" font-weight="700" fill="#0f172a">8-Bit Segmented Current-Steering DAC (GPDK45)</text>
+  <text x="52" y="84" font-size="15" fill="#475569">4-bit thermometer MSB + 4-bit binary LSB architecture with SPI receiver, dummy-ringed array &amp; Miller TIA</text>
+
+  <g transform="translate(888, 34)">
+    <rect x="0" y="0" width="84" height="32" rx="16" fill="#e2e8f0" stroke="#cbd5e1"/>
+    <text x="42" y="21" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">45 nm</text>
+    <rect x="92" y="0" width="76" height="32" rx="16" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="130" y="21" text-anchor="middle" font-size="12" font-weight="600" fill="#0369a1">1.0 V</text>
+    <rect x="176" y="0" width="84" height="32" rx="16" fill="#ccfbf1" stroke="#5eead4"/>
+    <text x="218" y="21" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">DRC/LVS</text>
+  </g>
+
+  <!-- Main Architecture Area -->
+  <!-- Block 1: SPI Receiver -->
+  <g transform="translate(56, 178)" filter="url(#sh)">
+    <rect width="166" height="196" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+    <rect width="166" height="34" rx="12" fill="#0d9488"/>
+    <rect y="20" width="166" height="14" fill="#0d9488"/>
+    <text x="83" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">SPI Receiver</text>
+    <text x="83" y="64" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">8-Bit Shift Reg</text>
+    <text x="83" y="84" text-anchor="middle" font-size="11.5" fill="#475569">+ Output Latches</text>
+    <line x1="20" y1="100" x2="146" y2="100" stroke="#e2e8f0"/>
+    <text x="83" y="122" text-anchor="middle" font-size="11" fill="#0f766e" font-weight="600">SDI · SCK · CS</text>
+    <text x="83" y="140" text-anchor="middle" font-size="11" fill="#64748b">CS-gated clock</text>
+    <text x="83" y="158" text-anchor="middle" font-size="11" fill="#64748b">LDAC hold latch</text>
+    <text x="83" y="180" text-anchor="middle" font-size="10.5" fill="#475569">10 kS/s update</text>
+  </g>
+
+  <!-- Split MSB/LSB buses -->
+  <path d="M 222 232 L 284 232" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="253" y="220" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">4 MSBs</text>
+
+  <path d="M 222 326 L 478 326" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="350" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">4 LSBs (Binary: 1, 2, 4, 8 × I<tspan dy="2" font-size="8.5">u</tspan><tspan dy="-2">)</tspan></text>
+
+  <!-- Block 2: Thermometer Decoder -->
+  <g transform="translate(288, 178)" filter="url(#sh)">
+    <rect width="154" height="106" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect width="154" height="32" rx="12" fill="#0284c7"/>
+    <rect y="18" width="154" height="14" fill="#0284c7"/>
+    <text x="77" y="21" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Therm. Decoder</text>
+    <text x="77" y="58" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">4-bit → 15-bit</text>
+    <text x="77" y="76" text-anchor="middle" font-size="11" fill="#475569">Unary MSB control</text>
+    <text x="77" y="94" text-anchor="middle" font-size="10.5" fill="#0369a1">Low glitch energy</text>
+  </g>
+  <line x1="442" y1="232" x2="478" y2="232" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Block 3: 256-Unit Current Source Array -->
+  <g transform="translate(482, 134)" filter="url(#sh)">
+    <rect width="346" height="298" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+    <rect width="346" height="36" rx="14" fill="#0f172a"/>
+    <rect y="20" width="346" height="16" fill="#0f172a"/>
+    <text x="173" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">256-Unit Common-Centroid Array</text>
+
+    <!-- Dummy Ring outer frame -->
+    <rect x="26" y="54" width="294" height="168" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="173" y="71" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">DUMMY TRANSISTOR RING (MATCHING)</text>
+
+    <!-- Active Grid Representation -->
+    <g transform="translate(44, 80)">
+      <!-- Thermometer MSB groups (15 blocks) -->
+      <rect x="0" y="0" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="52" y="0" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="104" y="0" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="156" y="0" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="208" y="0" width="48" height="34" rx="4" fill="#0284c7"/>
+
+      <rect x="0" y="38" width="48" height="34" rx="4" fill="#0369a1"/>
+      <rect x="52" y="38" width="48" height="34" rx="4" fill="#0369a1"/>
+      <rect x="104" y="38" width="48" height="34" rx="4" fill="#0d9488"/>
+      <rect x="156" y="38" width="48" height="34" rx="4" fill="#0369a1"/>
+      <rect x="208" y="38" width="48" height="34" rx="4" fill="#0369a1"/>
+
+      <rect x="0" y="76" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="52" y="76" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="104" y="76" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="156" y="76" width="48" height="34" rx="4" fill="#0284c7"/>
+      <rect x="208" y="76" width="48" height="34" rx="4" fill="#0284c7"/>
+
+      <!-- Binary labels inside center block -->
+      <text x="128" y="59" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">LSB×4</text>
+      <text x="24" y="21" text-anchor="middle" font-size="9.5" font-weight="600" fill="#e0f2fe">16·I<tspan dy="1.5" font-size="7.5">u</tspan></text>
+      <text x="232" y="21" text-anchor="middle" font-size="9.5" font-weight="600" fill="#e0f2fe">16·I<tspan dy="1.5" font-size="7.5">u</tspan></text>
+      <text x="24" y="97" text-anchor="middle" font-size="9.5" font-weight="600" fill="#e0f2fe">16·I<tspan dy="1.5" font-size="7.5">u</tspan></text>
+      <text x="232" y="97" text-anchor="middle" font-size="9.5" font-weight="600" fill="#e0f2fe">16·I<tspan dy="1.5" font-size="7.5">u</tspan></text>
+    </g>
+
+    <text x="173" y="246" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">I<tspan dy="2" font-size="9">unit</tspan><tspan dy="-2"> = 100 nA  ·  I</tspan><tspan dy="2" font-size="9">FS</tspan><tspan dy="-2"> = 25.6 µA  (19 groups)</tspan></text>
+    <text x="173" y="266" text-anchor="middle" font-size="11" fill="#475569">Current sources: 500 nm / 3 µm (high r<tspan dy="2" font-size="8.5">o</tspan><tspan dy="-2">)</tspan></text>
+    <text x="173" y="284" text-anchor="middle" font-size="11" fill="#475569">Differential switches: 300 nm / 120 nm</text>
+  </g>
+
+  <!-- Bias Block below SPI/Decoder -->
+  <g transform="translate(154, 412)" filter="url(#sh)">
+    <rect width="232" height="84" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+    <text x="116" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">β-Multiplier Bias</text>
+    <text x="116" y="56" text-anchor="middle" font-size="11.5" fill="#475569">I<tspan dy="2" font-size="8.5">ref</tspan><tspan dy="-2"> = 100 nA  ·  V</tspan><tspan dy="2" font-size="8.5">ref</tspan><tspan dy="-2"> = 500 mV</tspan></text>
+    <text x="116" y="73" text-anchor="middle" font-size="10.5" fill="#64748b">Shared bias for core &amp; TIA</text>
+  </g>
+  <path d="M 386 454 L 655 454 L 655 435" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <path d="M 386 472 L 992 472 L 992 380" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+
+  <!-- Differential Current arrows to TIA -->
+  <line x1="828" y1="242" x2="884" y2="242" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="856" y="232" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">I<tspan dy="2" font-size="8">out+</tspan></text>
+  <line x1="828" y1="312" x2="884" y2="312" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="856" y="302" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">I<tspan dy="2" font-size="8">out−</tspan></text>
+
+  <!-- Block 4: 2-Stage Miller TIA -->
+  <g transform="translate(888, 178)" filter="url(#sh)">
+    <rect width="206" height="196" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect width="206" height="34" rx="12" fill="#0369a1"/>
+    <rect y="20" width="206" height="14" fill="#0369a1"/>
+    <text x="103" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2-Stage Miller TIA</text>
+    <text x="103" y="64" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">I-to-V Output Stage</text>
+    <line x1="22" y1="80" x2="184" y2="80" stroke="#e2e8f0"/>
+    <text x="103" y="106" text-anchor="middle" font-size="11.5" fill="#475569">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2"> ≈ 28.4 kΩ</tspan></text>
+    <text x="103" y="128" text-anchor="middle" font-size="11.5" fill="#475569">R<tspan dy="2" font-size="8.5">B</tspan><tspan dy="-2"> ≈ 31.6 kΩ</tspan></text>
+    <text x="103" y="152" text-anchor="middle" font-size="11" fill="#0369a1" font-weight="600">Balancing R<tspan dy="2" font-size="8.5">T</tspan><tspan dy="-2"> on I</tspan><tspan dy="2" font-size="8.5">out−</tspan></text>
+    <text x="103" y="176" text-anchor="middle" font-size="11" fill="#64748b">Swing: 90 mV – 920 mV</text>
+  </g>
+
+  <line x1="1094" y1="276" x2="1146" y2="276" stroke="#0d9488" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+  <text x="1142" y="262" text-anchor="end" font-size="12" font-weight="700" fill="#0f766e">V<tspan dy="2" font-size="9">OUT</tspan></text>
+
+  <!-- Layout Note Pill -->
+  <rect x="482" y="458" width="612" height="58" rx="10" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.3"/>
+  <text x="788" y="483" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">Physical Implementation: 90 µm × 95 µm (0.0085 mm²) · Symmetric Routing · DRC &amp; LVS Clean</text>
+  <text x="788" y="503" text-anchor="middle" font-size="11" fill="#475569">Common-centroid &amp; interdigitated TIA input pair; post-layout preserves monotonicity (INL ≈ ±2 LSB near rails)</text>
+
+  <!-- Bottom Metrics Strip -->
+  <g transform="translate(44, 574)">
+    <rect width="1112" height="72" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(30, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">PRE-LAYOUT DNL</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0f172a">±0.4 LSB</text>
+    </g>
+    <line x1="258" y1="16" x2="258" y2="56" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(284, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">PRE-LAYOUT INL</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0284c7">±0.7 LSB</text>
+    </g>
+    <line x1="538" y1="16" x2="538" y2="56" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(564, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">FULL-SCALE CURRENT</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0f172a">25.6 µA</text>
+    </g>
+    <line x1="820" y1="16" x2="820" y2="56" stroke="#e2e8f0" stroke-width="1.5"/>
+    <g transform="translate(846, 14)">
+      <text x="0" y="18" font-size="11.5" font-weight="600" fill="#64748b">TOTAL SILICON AREA</text>
+      <text x="0" y="42" font-size="22" font-weight="700" fill="#0d9488">0.0085 mm²</text>
+    </g>
+  </g>
+</svg>
