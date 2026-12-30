@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Complex Impedance Analyzer
-description: 100 Hz–100 kHz mixed-signal PCB instrument with auto-balancing bridge, synchronous I/Q demodulation, and STM32 calibration.
+description: Jan 2026 – Mar 2026 · 100 Hz–100 kHz mixed-signal PCB impedance analyzer with ABB, synchronous I/Q demodulation, and STM32 calibration.
 img: assets/img/projects/impedance_analyzer_arch.svg
-importance: 5
+importance: 3
 category: coursework
 related_publications: false
 ---

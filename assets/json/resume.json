@@ -98,21 +98,21 @@
       ]
     },
     {
-      "name": "Monitoring System for Liquid Insulating Performance in Transformers",
-      "startDate": "2023-10-01",
-      "endDate": "2024-06-01",
-      "summary": "Oil-filled quadruplet cavity filter sensor with 5% FBW, transmission zero, and −40 dB stopband attenuation.",
-      "highlights": [
-        "Team Leader; extracted coupling matrix in CST and simulated in HFSS."
-      ]
-    },
-    {
       "name": "Mixed-Signal Chip Testing of MT8880 on Automatic Test Equipment",
       "startDate": "2024-04-01",
       "endDate": "2024-06-01",
       "summary": "AC/DC and functional characterization of an MT8880 DTMF transceiver on a Sinodyne ST3020 ATE.",
       "highlights": [
         "Designed and fabricated custom test PCBs in Altium Designer."
+      ]
+    },
+    {
+      "name": "Monitoring System for Liquid Insulating Performance in Transformers",
+      "startDate": "2023-10-01",
+      "endDate": "2024-06-01",
+      "summary": "Oil-filled quadruplet cavity filter sensor with 5% FBW, transmission zero, and −40 dB stopband attenuation.",
+      "highlights": [
+        "Team Leader; extracted coupling matrix in CST and simulated in HFSS."
       ]
     }
   ],

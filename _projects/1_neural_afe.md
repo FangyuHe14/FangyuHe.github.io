@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Neural Recording AFE (65-nm CMOS)
-description: Low-power shared-ramp analog front-end for ultra-scalable extracellular action-potential recording (Imperial MSc Thesis).
+description: Nov 2025 – Sep 2026 · Low-power shared-ramp 65-nm CMOS neural recording AFE (Imperial MSc Thesis).
 img: assets/img/projects/neural_afe_arch.svg
 importance: 1
 category: research

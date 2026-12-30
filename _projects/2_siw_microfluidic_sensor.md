@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Microfluidic SIW Liquid Sensor
-description: Slot-ring TE101 substrate-integrated waveguide sensor with VNA-free AD8302 readout (Beijing Excellent Bachelor's Thesis 2025).
+description: Aug 2024 – May 2025 · Slot-ring TE101 SIW microfluidic liquid sensor with VNA-free AD8302 readout (Beijing Excellent Bachelor's Thesis 2025).
 img: assets/img/projects/siw_microfluidic_sensor.svg
-importance: 2
+importance: 4
 category: research
 related_publications: false
 ---

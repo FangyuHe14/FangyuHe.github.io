@@ -1,9 +1,9 @@
 ---
 layout: page
 title: MT8880 ATE Mixed-Signal Testing
-description: AC/DC and functional characterization of an MT8880 DTMF transceiver on a Sinodyne ST3020 ATE platform (CICIEC 2024).
+description: Apr 2024 – Jun 2024 · AC/DC and functional characterization of an MT8880 DTMF transceiver on a Sinodyne ST3020 ATE platform (CICIEC).
 img: assets/img/projects/mt8880_ate_test.svg
-importance: 6
+importance: 5
 category: coursework
 related_publications: false
 ---

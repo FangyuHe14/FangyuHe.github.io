@@ -74,14 +74,6 @@ cv:
           - Covered 10 Ω–1 MΩ in simulation and bench-validated 100 Ω–1 MΩ resistive loads (1.39–2.53% error; 6.96% worst-case at 100 Ω) and nanofarad capacitive loads (within ±3.64% error).
           - Integrated the analog hardware with STM32 synchronized dual-channel ADC sampling, interrupt-driven auto-ranging, offset/open calibration, and beat-frequency phase compensation.
 
-      - name: Monitoring System for Liquid Insulating Performance in Transformers
-        start_date: 2023-10
-        end_date: 2024-06
-        summary: "BUPT College Students' Innovation and Entrepreneurship Training Program — Team Leader (Advisor: Assoc. Prof. Zhijiao Chen)."
-        highlights:
-          - Designed a transformer-oil-filled quadruplet cavity filter sensor tracking oil permittivity shifts via passband movement at a fixed frequency.
-          - Achieved 5% fractional bandwidth, one transmission zero, and −40 dB stopband attenuation via CST coupling-matrix extraction and HFSS simulation.
-
       - name: Mixed-Signal Chip Testing of MT8880 on Automatic Test Equipment
         start_date: 2024-04
         end_date: 2024-06
@@ -89,6 +81,14 @@ cv:
         highlights:
           - Tested AC/DC and functional specifications of an MT8880 DTMF transceiver on a Sinodyne ST3020 ATE platform.
           - Designed and fabricated custom interface and test PCBs in Altium Designer.
+
+      - name: Monitoring System for Liquid Insulating Performance in Transformers
+        start_date: 2023-10
+        end_date: 2024-06
+        summary: "BUPT College Students' Innovation and Entrepreneurship Training Program — Team Leader (Advisor: Assoc. Prof. Zhijiao Chen)."
+        highlights:
+          - Designed a transformer-oil-filled quadruplet cavity filter sensor tracking oil permittivity shifts via passband movement at a fixed frequency.
+          - Achieved 5% fractional bandwidth, one transmission zero, and −40 dB stopband attenuation via CST coupling-matrix extraction and HFSS simulation.
 
     Awards:
       - title: Excellent Bachelor's Thesis of Beijing Municipality

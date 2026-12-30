@@ -1,9 +1,9 @@
 ---
 layout: page
 title: 8-Bit Segmented Current-Steering DAC
-description: 10 kS/s 4+4 segmented CSDAC in GPDK45 with SPI receiver, dummy-ringed common-centroid layout, and Miller TIA.
+description: Jan 2026 – Mar 2026 · 10 kS/s 4+4 segmented CSDAC in GPDK45 with SPI receiver, common-centroid layout, and Miller TIA.
 img: assets/img/projects/csdac_arch.svg
-importance: 4
+importance: 2
 category: coursework
 related_publications: false
 ---

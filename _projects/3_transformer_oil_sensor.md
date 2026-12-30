@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Transformer Oil Cavity Filter Sensor
-description: Quadruplet coupled-cavity microwave filter for inline transformer oil permittivity monitoring (BUPT Innovation Program).
+description: Oct 2023 – Jun 2024 · Quadruplet coupled-cavity microwave filter for inline transformer oil permittivity monitoring (BUPT Innovation Program).
 img: assets/img/projects/transformer_oil_filter.svg
-importance: 3
+importance: 6
 category: research
 related_publications: false
 ---

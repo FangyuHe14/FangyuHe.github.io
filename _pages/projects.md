@@ -2,10 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Selected research and engineering projects across analog/mixed-signal IC design, biomedical interfaces, and microwave/microfluidic sensing.
+description: Selected research and engineering projects in reverse chronological order across analog/mixed-signal IC design, biomedical interfaces, and microwave/microfluidic sensing.
 nav: true
 nav_order: 1
-display_categories: [research, coursework]
 horizontal: false
 ---
 
