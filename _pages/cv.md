@@ -10,3 +10,5 @@ description: Academic curriculum vitae covering education, research experience, 
 toc:
   sidebar: left
 ---
+
+<!-- Rebuild site with rendered Fangyu_He_CV.pdf -->
