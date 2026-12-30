@@ -11,4 +11,4 @@ toc:
   sidebar: left
 ---
 
-<!-- Rebuild site with rendered Fangyu_He_CV.pdf -->
+<!-- Rebuild site with chronologically ordered Fangyu_He_CV.pdf -->
